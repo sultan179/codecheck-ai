@@ -1,7 +1,7 @@
 import numpy as np
 import psycopg
 from pydantic import BaseModel
-
+EMBEDDING_MODEL = "BAAI/bge-small-en-v1.5"
 
 class RetrievedArticle(BaseModel):
     article_id: str
